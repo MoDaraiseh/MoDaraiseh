@@ -4,6 +4,8 @@ BEng Robotics & AI student at the University of Birmingham Dubai (graduating 202
 
 I build practical tools in Python: scrapers that track regulatory change, automated reports, and multi-agent workflows with Claude Code.
 
+Contact: [LinkedIn](https://www.linkedin.com/in/mohammaddaraiseh/)
+
 ## Projects
 
 | Project | What it does | Built with |
